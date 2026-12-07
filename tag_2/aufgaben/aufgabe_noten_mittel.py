@@ -10,7 +10,7 @@ Gegeben ist eine Liste `noten`, die die Noten der Studenten enthält:
 noten = [80, 90, 75, 85, 95, 65, 70, 88, 92, 83]
 
 
-1. Berechne den Durchschnitt (Mittelwert) der Noten.
+1. Berechne den Durchschnitt (Mittelwert) der Noten. Nutze dazu len(noten) und sum(noten)
 2. Finde die höchste und niedrigste Note in der Liste.
 3. Bestimme die Anzahl der Studenten, die eine Note über 90 erreicht haben.
 4. Erstelle eine neue Liste `passing_grades`, die nur die Noten enthält, die größer oder gleich 70 sind.

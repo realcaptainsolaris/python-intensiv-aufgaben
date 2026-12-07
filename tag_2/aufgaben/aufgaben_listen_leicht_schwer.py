@@ -1,16 +1,26 @@
 """
+LEICHT
 Aufgabe 1:
 Gib alle Servernamen aus der Liste einzeln aus.
+
+srv-web01
+srv-db01
+srv-backup01
+
 """
 
 servers = ["srv-web01", "srv-db01", "srv-backup01"]
 
 
 """
+LEICHT
 Aufgabe 2:
 Gib alle Servernamen mit ihrer Positionsnummer aus.
-"""
 
+1 - srv-web01
+2 - srv-db01
+3 - srv-backup01
+"""
 servers = ["srv-web01", "srv-db01", "srv-backup01"]
 
 
@@ -43,6 +53,7 @@ logfiles = ["auth.log", "syslog", "kernel.log"]
 
 
 """
+MITTEL
 Aufgabe 6:
 Übernimm nur erlaubte Statuscodes in eine neue Liste.
 Ergebnis: [200, 200, 301]
@@ -53,6 +64,7 @@ allowed_codes = [200, 301]
 
 
 """
+MITTEL
 Aufgabe 7:
 Entferne Unterstriche aus Benutzernamen.
 Leere Namen sollen nicht übernommen werden.
@@ -63,6 +75,7 @@ users = ["max_muster", "admin_user", "_", "backup_"]
 
 
 """
+SCHWER
 Aufgabe 8:
 Bereinige Hostnamen.
 Entferne Leerzeichen, Steuerzeichen und den Buchstaben "x".
@@ -74,6 +87,7 @@ hosts = [" xweb01 ", "\ndbx01", "\tproxy ", " x "]
 
 
 """
+SCHWER
 Aufgabe 9:
 Kombiniere die Servernamen mit den IP-Endungen.
 

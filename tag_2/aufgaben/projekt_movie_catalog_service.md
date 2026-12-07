@@ -69,7 +69,6 @@ The Matrix (1999) - Sci-Fi - Bewertung: 8.7
 Alien (1979) - Sci-Fi - Bewertung: 8.5
 Gladiator (2000) - Action - Bewertung: 8.4
 ...
-```
 
 ---
 
